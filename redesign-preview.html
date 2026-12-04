@@ -586,8 +586,8 @@ html[data-theme="dark"][data-bgimg="1"] body::before, html[data-theme="dark"][da
 }
 .bg-thumb { width: 64px; height: 40px; border-radius: 10px; background-size: cover; background-position: center; border: 1px solid var(--glass-border); flex-shrink: 0; }
 
-/* ============ 聊天底部让位：进入聊天时 Tab 栏缩小（见下方 .mini），composer 贴底 ============ */
-#app[data-tab="chat"] #v-chat { bottom: calc(62px + env(safe-area-inset-bottom)); }
+/* ============ 聊天底部让位：进入聊天时 Tab 栏缩小（见上方 .mini），composer 贴住 mini 栏顶 ============ */
+#app[data-tab="chat"] #v-chat { bottom: calc(46px + env(safe-area-inset-bottom)); }
 @media (min-width: 900px) {
   #app[data-tab="chat"] #v-chat { bottom: 66px; }
 }
